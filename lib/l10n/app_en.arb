@@ -1,0 +1,48 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Math Trainer",
+
+  "enterYourName": "Enter your name",
+  "firstNameHint": "First name",
+  "lastNameHint": "Last name",
+  "student": "Student",
+
+  "selectLanguage": "Select Language",
+  "chooseTopic": "Choose topic",
+  "topicAddition": "Addition",
+  "topicSubtraction": "Subtraction",
+  "topicMultiplication": "Multiplication",
+  "topicDivision": "Division",
+
+
+  "difficultyLabel": "Difficulty",
+  "levelLabel": "Level",
+  "reset": "Reset",
+  "totalLabel": "Total",
+  "correctLabel": "Correct",
+  "wrongLabel": "Wrong",
+
+  "averageScore": "Average score",
+
+  "showAnswer": "Answer",
+  "correctFeedback": "Correct! Well done!",
+  "wrongFeedback": "Wrong! Try again.",
+  "solvedFeedback": "Solved with hint.",
+
+  "ok": "OK",
+
+  "warning_title": "Small screen",
+  "warning_content": "Screen height is too small for proper display.",
+
+  "statisticsTitle": "Statistics",
+
+  "today": "Today",
+  "thisWeek": "This Week",
+  "thisMonth": "This Month",
+  "thisYear": "This Year",
+  "allTime": "All Time",
+  "selectPeriod": "Select period",
+  "noStatistics": "No statistics available yet."
+}
+

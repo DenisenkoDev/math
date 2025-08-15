@@ -1,0 +1,46 @@
+{
+  "@@locale": "ru",
+
+  "appTitle": "Тренажёр по математике",
+
+  "enterYourName": "Введите ваше имя",
+  "firstNameHint": "Имя",
+  "lastNameHint": "Фамилия",
+  "student": "Ученик",
+
+  "selectLanguage": "Выберите язык",
+  "chooseTopic": "Выберите тему",
+  "topicAddition": "Сложение",
+  "topicSubtraction": "Вычитание",
+  "topicMultiplication": "Умножение",
+  "topicDivision": "Деление",
+
+  "difficultyLabel": "Сложность",
+  "levelLabel": "Уровень",
+  "reset": "Сброс",
+  "totalLabel": "Всего",
+  "correctLabel": "Правильно",
+  "wrongLabel": "Неправильно",
+
+  "averageScore": "Средний балл",
+
+  "showAnswer": "Ответ",
+  "correctFeedback": "Правильно! Отлично!",
+  "wrongFeedback": "Неправильно! Попробуйте ещё раз.",
+  "solvedFeedback": "Решено с подсказкой.",
+
+  "ok": "ОК",
+
+  "warning_title": "Маленький экран",
+  "warning_content": "Высота экрана слишком мала для корректного отображения.",
+
+  "statisticsTitle": "Статистика",
+
+  "today": "Сегодня",
+  "thisWeek": "На этой неделе",
+  "thisMonth": "В этом месяце",
+  "thisYear": "В этом году",
+  "allTime": "За всё время",
+  "selectPeriod": "Выберите период",
+  "noStatistics": "Статистика пока недоступна."
+}

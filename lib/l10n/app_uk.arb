@@ -1,0 +1,47 @@
+{
+  "@@locale": "uk",
+
+  "appTitle": "Тренажер з математики",
+
+  "enterYourName": "Введіть ваше ім'я",
+  "firstNameHint": "Ім'я",
+  "lastNameHint": "Прізвище",
+  "student": "Учень",
+
+  "selectLanguage": "Оберіть мову",
+  "chooseTopic": "Оберіть тему",
+  "topicAddition": "Додавання",
+  "topicSubtraction": "Віднімання",
+  "topicMultiplication": "Множення",
+  "topicDivision": "Ділення",
+
+  "difficultyLabel": "Складність",
+  "levelLabel": "Рівень",
+  "reset": "Скинути",
+  "totalLabel": "Всього",
+  "correctLabel": "Правильно",
+  "wrongLabel": "Неправильно",
+
+  "averageScore": "Середній бал",
+
+  "showAnswer": "Відповідь",
+  "correctFeedback": "Правильно! Молодець!",
+  "wrongFeedback": "Неправильно! Спробуйте ще раз.",
+  "solvedFeedback": "Вирішено з підказкою",
+
+  "ok": "ОК",
+
+  "warning_title": "Маленький екран",
+  "warning_content": "Висота екрану занадто мала для коректного відображення.",
+
+  "statisticsTitle": "Статистика",
+
+  "today": "Сьогодні",
+  "thisWeek": "Цього тижня",
+  "thisMonth": "Цього місяця",
+  "thisYear": "Цього року",
+  "allTime": "За весь час",
+  "selectPeriod": "Оберіть період",
+  "noStatistics": "Статистика ще недоступна."
+}
+
